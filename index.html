@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spearbound</title>
+<meta name="description" content="Spearbound is a free top-down action game set in the Sultanate of Silangan. Download it for Windows or Android.">
+<meta property="og:title" content="Spearbound">
+<meta property="og:description" content="A tale of the Sultanate of Silangan. For Windows and Android.">
+<link rel="icon" href="img/dao.png">
+<style>
+@font-face{font-family:Lilita;src:url(fonts/LilitaOne.ttf);font-display:swap}
+@font-face{font-family:Baloo;src:url(fonts/Baloo2.ttf);font-weight:400 800;font-display:swap}
+:root{color-scheme:dark;--gold:#e0a743;--ink:#2a130a;--wood:#3b1d12;--dark:#20100b;--cream:#f7e6c4;--red:#b8242c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--dark);color:var(--cream);font:500 17px/1.5 Baloo,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Lilita,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,4vw,44px);color:#f6c453}
+p{margin:0;max-width:62ch}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+header{background:var(--gold);color:var(--ink);overflow:hidden}
+header .in{display:grid;grid-template-columns:1fr 1fr;align-items:end;min-height:min(80vh,680px);padding:0 max(5vw,16px)}
+header .txt{align-self:center;padding:40px 0;display:grid;gap:18px}
+h1{font-size:clamp(52px,8vw,104px)}
+header p{font-size:20px;max-width:36ch}
+header img{image-rendering:pixelated;width:min(100%,620px);justify-self:end}
+.get{display:flex;flex-wrap:wrap;gap:14px}
+.get a{background:var(--red);color:#fff;text-decoration:none;border-radius:8px;padding:12px 22px;font-weight:700;font-size:19px;line-height:1.25;box-shadow:0 5px 0 #6d1218}
+.get a+a{background:var(--ink);box-shadow:0 5px 0 #0e0502}
+.get a:hover{filter:brightness(1.12)}
+.get small{display:block;font-size:14px;font-weight:500}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.wide{width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px)}
+.two>div{display:grid;gap:14px;align-content:start}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,36px);margin-top:32px}
+figure{margin:0}
+figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
+figcaption{margin-top:8px}
+.wood{background:var(--wood)}
+table{width:100%;border-collapse:collapse;margin-top:24px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-top:1px solid #8a5423;vertical-align:top}
+thead th{border:0;color:#f6c453}
+ol{margin:0;padding-left:1.3em}
+li{margin-bottom:6px}
+@media(max-width:700px){header .in{grid-template-columns:1fr;min-height:0}header .txt{padding:40px 0 0}header img{justify-self:center;width:min(88%,380px)}.two,.shots{grid-template-columns:1fr}table{font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="txt">
+<h1>Spearbound</h1>
+<p>A sultan buys Dao for one bead of gold and drops him into the pit. Pick up the spear and fight your way out.</p>
+<div class="get">
+<a href="https://github.com/saintkian/spearbound/releases/latest/download/Spearbound-Windows.zip">Download for Windows<small>Zip, 36 MB</small></a>
+<a href="https://github.com/saintkian/spearbound/releases/latest/download/Spearbound-Android.apk">Download for Android<small>APK, 16 MB, Android 8 or newer</small></a>
+</div>
+</div>
+<img src="img/dao.png" width="1024" height="1024" alt="Dao, a mountain warrior with a red headband, a hornbill feather and a boar-tusk necklace">
+</div></header>
+<main>
+<img class="wide" src="img/arena.png" width="1280" height="720" alt="Dao fights three creatures in a sunlit arena packed with spectators">
+<section class="band"><div class="in">
+<h2>From the pit to the open island</h2>
+<div class="shots">
+<figure><img src="img/lola.png" alt="A grandmother reads from an old book to three children in a living room" loading="lazy"><figcaption>Lola opens an old book, and the story begins.</figcaption></figure>
+<figure><img src="img/river.png" alt="Dao by a wooden bridge over a river in the forest" loading="lazy"><figcaption>Cross the island to find the forbidden cave.</figcaption></figure>
+<figure><img src="img/cave.png" alt="Dao parries a creature in a violet cave" loading="lazy"><figcaption>Time a block just right for a perfect parry.</figcaption></figure>
+<figure><img src="img/forge.png" alt="The forge screen with Dao wearing a horned armor set" loading="lazy"><figcaption>Bring the old smith what creatures leave behind, and wear it.</figcaption></figure>
+</div>
+</div></section>
+<section class="band wood"><div class="in">
+<h2>Controls</h2>
+<table>
+<thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th><th>Touch</th></tr></thead>
+<tbody>
+<tr><td>Move</td><td>WASD</td><td>Left stick</td><td>Left thumb</td></tr>
+<tr><td>Attack, hold to charge</td><td>Left click or J</td><td>X</td><td>Attack</td></tr>
+<tr><td>Block or parry</td><td>Right click or K</td><td>LB or B</td><td>Block</td></tr>
+<tr><td>Dodge</td><td>Space or Shift</td><td>A</td><td>Dodge</td></tr>
+<tr><td>Heal</td><td>R</td><td>Y</td><td>The gourd</td></tr>
+<tr><td>Spear skills</td><td>1, 2, 3</td><td>Hold LT, then X, Y or A</td><td>Numbered buttons</td></tr>
+<tr><td>Talk or use</td><td>E</td><td>RB</td><td>Use</td></tr>
+</tbody></table>
+</div></section>
+<section class="band"><div class="in two">
+<div><h2>Install on Windows</h2><ol><li>Download the zip and extract all of it.</li><li>Open the Spearbound folder and run Spearbound.exe.</li><li>Windows may warn about an unknown publisher, because the game is not signed. Choose More info, then Run anyway.</li></ol></div>
+<div><h2>Install on Android</h2><ol><li>Download the APK on your phone and open it.</li><li>Allow apps from outside the Play Store when the phone asks.</li><li>This version is an early test build. It has been tried with touch controls on a computer, but not yet on a real phone.</li></ol></div>
+</div></section>
+</main>
+<footer class="band wood"><div class="in"><p>Spearbound. All versions and older files are on <a href="https://github.com/saintkian/spearbound/releases">GitHub</a>. Fonts: Lilita One and Baloo 2, under the Open Font License.</p></div></footer>
+</body>
+</html>
